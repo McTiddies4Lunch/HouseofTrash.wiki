@@ -1,0 +1,52 @@
+Donation Tiers
+
+_**$5 | Tier One:**_
+
+* Discord Role
+
+* Building Supply Kit 
+
+_That includes: 6 Boxes of Nails, 2 Hammers, Pliers, Saw, BBP Crafting Table_
+
+
+
+_**$15 | Tier Two:**_
+
+* Reserved Slot
+
+* 1 Item Choice (Within Reason & Refreshes Monthly)
+
+* Discord Role
+
+
+_**$20 | Tier Three:**_
+
+* Reserved Slot
+
+* 2 Item Choices (Within Reason & Refreshes Monthly)
+
+*  Discord Role
+
+
+_**$30 |Tier Four:**_
+
+* Reserved Slot
+* 5 Item Choices (Within Reason & Refreshes Monthly)
+* VIP Donor Discord Role
+* You will know about any updates or changes before they’re made public
+
+**Donation Info:**
+
+* Donator Discord role – Donors will receive a new role and will have access to a new donator channel during the month of his donate
+
+* Donator support – Users are able to donate in order to receive prioritized support when needing help with in-game or out-of-game issues. This priority support DOES NOT give them the ability to receive perks that other players don’t, but means our staff team will prioritize helping them in situations.
+
+* Reserved Slots – Users are able to donate in order to receive a reserve slot, this means that if you try to join and the server is full you will be pushed through regardless.
+
+* Donation items – Users are able to donate in order to receive 1-5 items (depending on rank) You will be able to claim new items each month you donate.
+
+* Donation utilization – All donations provided to the community fund are used solely for the purpose of upkeep, promotion and maintenance of our community game servers and discord server. These funds are NOT used outside of this community by anybody.
+
+* Future changes – All donations are given with the awareness that should any regulations change within the Bohemia Interactive Monetization rules, Discord Rules or otherwise, your donation perks may be suspended without refund/reimbursal. You are donating to support the community, NOT to gain access to perks. 
+ 
+**IMPORTANT: ALL DONATIONS ARE NON REFUNDABLE.**
