@@ -1,6 +1,6 @@
 _**Donate here: paypal.me/mt4l9899**_
 
-Remember to leave your Disord in the description of the transaction Example: McTiddies4Lunch#3550
+_Remember to leave your Discord in the description of the transaction Example: McTiddies4Lunch#3550_
 
 
 Donation Tiers
