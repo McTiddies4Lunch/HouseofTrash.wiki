@@ -1,4 +1,4 @@
-_**[Donate Here](paypal.me/mt4l9899)**_
+_**Donate here: paypal.me/mt4l9899**_
 
 
 Donation Tiers
