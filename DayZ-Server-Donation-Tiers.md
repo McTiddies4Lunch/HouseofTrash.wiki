@@ -17,7 +17,7 @@ _That includes: 6 Boxes of Nails, 2 Hammers, Pliers, Saw, and a BBP Crafting Tab
 
 _**$15 | Tier Two:**_
 
-* Reserved Slot
+* Priority Slot
 
 * 1 Item Choice (Within Reason & Refreshes Monthly)
 
@@ -28,7 +28,7 @@ _**$15 | Tier Two:**_
 
 _**$20 | Tier Three:**_
 
-* Reserved Slot
+* Priority Slot
 
 * 2 Item Choices (Within Reason & Refreshes Monthly)
 
@@ -39,7 +39,7 @@ _**$20 | Tier Three:**_
 
 _**$30 |Tier Four:**_
 
-* Reserved Slot
+* Priority Slot
 
 * 5 Item Choices (Within Reason & Refreshes Monthly)
 
@@ -57,7 +57,7 @@ _**$30 |Tier Four:**_
 
 * Donator support – Users are able to donate in order to receive prioritized support when needing help with in-game or out-of-game issues. This priority support DOES NOT give them the ability to receive perks that other players don’t, but means our staff team will prioritize helping them in situations.
 
-* Reserved Slots – Users are able to donate in order to receive a reserve slot, this means that if you try to join and the server is full you will be pushed through regardless.
+* Priority Slots – Users are able to donate in order to receive a Priority slot, this means that if you try to join and the server is full you will be put at the top of the queue.
 
 * Donation items – Users are able to donate in order to receive 1-5 items (depending on rank) You will be able to claim new items each month you donate.
 
