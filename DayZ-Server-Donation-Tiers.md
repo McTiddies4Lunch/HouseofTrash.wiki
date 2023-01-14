@@ -11,7 +11,7 @@ _**$5 | Tier One:**_
 
 * Building Supply Kit 
 
-_That includes: 6 Boxes of Nails, 2 Hammers, Pliers, Saw, BBP Crafting Table_
+_That includes: 6 Boxes of Nails, 2 Hammers, Pliers, Saw, BBP Crafting Table, and a Water Pump_
 
 
 
@@ -20,6 +20,8 @@ _**$15 | Tier Two:**_
 * Reserved Slot
 
 * 1 Item Choice (Within Reason & Refreshes Monthly)
+
+* Water Pump
 
 * Discord Role
 
@@ -30,14 +32,21 @@ _**$20 | Tier Three:**_
 
 * 2 Item Choices (Within Reason & Refreshes Monthly)
 
+* Water Pump
+
 *  Discord Role
 
 
 _**$30 |Tier Four:**_
 
 * Reserved Slot
+
 * 5 Item Choices (Within Reason & Refreshes Monthly)
+
 * VIP Donor Discord Role
+
+* Water Pump
+
 * You will know about any updates or changes before they’re made public
 
 **Donation Info:**
