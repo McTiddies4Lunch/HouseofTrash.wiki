@@ -9,8 +9,6 @@ _**$5 | Tier One:**_
 
 * Discord Role
 
-* Priority Slot
-
 * Building Supply Kit 
 
 _That includes: 6 Boxes of Nails, 2 Hammers, Pliers, Saw, and a BBP Crafting Table_
