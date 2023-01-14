@@ -11,7 +11,7 @@ _**$5 | Tier One:**_
 
 * Building Supply Kit 
 
-_That includes: 6 Boxes of Nails, 2 Hammers, Pliers, Saw, BBP Crafting Table_
+_That includes: 6 Boxes of Nails, 2 Hammers, Pliers, Saw, and a BBP Crafting Table_
 
 
 
