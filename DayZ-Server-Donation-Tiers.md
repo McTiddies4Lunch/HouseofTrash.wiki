@@ -51,7 +51,7 @@ _**$30 |Tier Four:**_
 
 **Donation Info:**
 
-* Donator Discord role – Donors will receive a new role and will have access to a new donator channel during the month of his donate
+* Donator Discord role – Donors will receive a new role and will have access to a new donator channel during the month of the donation
 
 * Donator support – Users are able to donate in order to receive prioritized support when needing help with in-game or out-of-game issues. This priority support DOES NOT give them the ability to receive perks that other players don’t, but means our staff team will prioritize helping them in situations.
 
